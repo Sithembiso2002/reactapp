@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/reactapp/static/css/main.34f28011.css",
+    "main.js": "/reactapp/static/js/main.86d88943.js",
+    "static/media/1.png": "/reactapp/static/media/1.fad1579fd497424f65c9.png",
+    "static/media/b1.png": "/reactapp/static/media/b1.c69b2e7c86e0b9cc4fff.png",
+    "static/media/logo2.png": "/reactapp/static/media/logo2.1657b53f72a4cdd2dd6c.png",
+    "index.html": "/reactapp/index.html",
+    "main.34f28011.css.map": "/reactapp/static/css/main.34f28011.css.map",
+    "main.86d88943.js.map": "/reactapp/static/js/main.86d88943.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.34f28011.css",
+    "static/js/main.86d88943.js"
+  ]
+}
